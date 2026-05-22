@@ -1,0 +1,11 @@
+# FastAPI atomic primer — pinned dependencies.
+# Versions match the 9-module course's requirements.txt so what students
+# see here is the same FastAPI / uvicorn they'll use throughout.
+#
+# Pydantic is technically pulled in transitively by fastapi, but it's
+# listed explicitly because the primer teaches Pydantic alongside FastAPI
+# and uvicorn — three names, three lines.
+
+fastapi==0.115.*
+uvicorn[standard]==0.32.*
+pydantic==2.*
